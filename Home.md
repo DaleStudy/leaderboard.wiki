@@ -7,7 +7,7 @@
 
 ## 즐겨찾기
 
-- 웹사이트: https://www.dalestudy.com/
-- GitHub 저장소: https://github.com/DaleStudy/leetcode-study/
-- Discord 채널: https://discord.com/channels/775115965964222492/1229860988170403901
-- 스터디 FAQ: https://github.com/DaleStudy/leetcode-study/discussions/54
+- URL: https://leaderboard.dalestudy.com/
+- 저장소: https://github.com/DaleStudy/leaderboard
+- 팀: https://github.com/orgs/DaleStudy/teams/leaderboard
+- 디자인: https://www.figma.com/files/team/1424559276163775752/project/286315548?fuid=589961364133774224
